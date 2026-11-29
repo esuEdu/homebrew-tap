@@ -1,8 +1,8 @@
 class Wraith < Formula
   desc "Terminal proxy for macOS that inspects HTTPS from one source you choose"
   homepage "https://esuedu.github.io/wraith/"
-  url "https://github.com/esuEdu/wraith/releases/download/v2.0.0/wraith-v2.0.0.tar.gz"
-  sha256 "bf6121fbe2e90f611851681e1ea0bbc6ad0de006b635d71e8560b63240c00a43"
+  url "https://github.com/esuEdu/wraith/releases/download/v2.1.0/wraith-v2.1.0.tar.gz"
+  sha256 "be7400072d43bb22204034643a2d6e7fa356c24f4f4a4370e97870d7d24d009e"
   license "MIT"
   head "https://github.com/esuEdu/wraith.git", branch: "main"
 
